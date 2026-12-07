@@ -1,6 +1,6 @@
 {
   "name": "korean-url-to-markdown",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "웹페이지 주소를 마크다운 텍스트로 변환하는 Node.js 라이브러리 | Convert a web page URL into clean Markdown text.",
   "keywords": [
     "korean",
