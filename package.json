@@ -1,0 +1,53 @@
+{
+  "name": "korean-url-to-markdown",
+  "version": "1.0.0",
+  "description": "웹페이지 주소를 마크다운 텍스트로 변환하는 Node.js 라이브러리 | Convert a web page URL into clean Markdown text.",
+  "keywords": [
+    "korean",
+    "korea",
+    "url-to-markdown",
+    "web-to-markdown",
+    "html-to-markdown",
+    "llm",
+    "rag",
+    "웹페이지변환",
+    "마크다운변환",
+    "URL본문추출",
+    "웹본문추출",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/url_to_markdown?utm_source=npm&utm_medium=lib&utm_campaign=korean-url-to-markdown",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-url-to-markdown.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-url-to-markdown/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
